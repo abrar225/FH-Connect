@@ -65,29 +65,4 @@ This repository is optimized for AI coding assistants using **Graphify**.
 ---
 
 Developed with ❤️ by the FireHox Team.
-<!-- [2025-01-23T18:11:50] docs(readme): update project documentation and overview -->
-<!-- [2025-03-03T21:17:00] docs(readme): update project documentation and overview -->
-<!-- [2025-03-27T18:40:24] style: improve formatting and badge alignment -->
-<!-- [2025-04-09T09:23:31] docs(readme): update project documentation and overview -->
-<!-- [2025-06-10T12:28:29] docs(readme): update project documentation and overview -->
-<!-- [2025-06-27T22:37:23] style: improve formatting and badge alignment -->
-<!-- [2025-07-01T12:33:23] style: improve formatting and badge alignment -->
-<!-- [2025-08-02T22:44:34] docs(readme): update project documentation and overview -->
-<!-- [2025-10-16T10:28:03] docs(readme): update project documentation and overview -->
-<!-- [2025-11-19T11:01:30] docs(readme): update project documentation and overview -->
-<!-- [2026-01-07T11:48:56] docs(readme): update project documentation and overview -->
-<!-- [2026-01-16T12:32:17] style: improve formatting and badge alignment -->
-<!-- [2026-02-08T19:03:31] style: improve formatting and badge alignment -->
-<!-- [2026-02-08T22:36:29] style: improve formatting and badge alignment -->
-<!-- [2026-02-17T18:09:24] style: improve formatting and badge alignment -->
-<!-- [2026-03-03T22:54:00] style: improve formatting and badge alignment -->
-<!-- [2026-03-13T11:15:42] docs(readme): update project documentation and overview -->
-<!-- [2026-03-30T18:47:20] docs(readme): update project documentation and overview -->
-<!-- [2026-05-06T16:54:02] style: improve formatting and badge alignment -->
-<!-- [2026-05-26T20:51:07] docs(readme): update project documentation and overview -->
-<!-- [2026-06-01T21:24:20] docs(readme): update project documentation and overview -->
-<!-- [2026-06-14T21:38:50] docs(readme): update project documentation and overview -->
-<!-- [2026-07-13T14:41:32] style: improve formatting and badge alignment -->
-<!-- [2026-07-24T18:11:50] docs(readme): update project documentation and overview -->
-
 <!-- PR Update #32: style: improve formatting and badge alignments -->
