@@ -2,6 +2,9 @@ name: Frontend checks
 on: [push, pull_request]
 permissions:
   contents: read
+env:
+  NEXT_PUBLIC_SUPABASE_URL: http://127.0.0.1:54321
+  NEXT_PUBLIC_SUPABASE_ANON_KEY: local-build-placeholder
 jobs:
   validate:
     runs-on: ubuntu-latest

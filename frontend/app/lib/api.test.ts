@@ -61,7 +61,7 @@ describe('api', () => {
 
     it('should return null when no session exists', async () => {
       const { supabase } = await import('@/lib/supabase');
-      vi.mocked(supabase.auth.getSession).mockResolvedValue({ data: { session: null } });
+      vi.mocked(supabase.auth.getSession).mockResolvedValue({ data: { session: null }, error: null });
       
       const token = await getAccessToken();
       

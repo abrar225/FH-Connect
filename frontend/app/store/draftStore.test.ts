@@ -1,36 +1,24 @@
-import { describe, it, expect, beforeEach, vi } from 'vitest';
-import { useDraftStore, DraftStore } from '../store/draftStore';
+import { describe, it, expect, beforeEach } from 'vitest';
+import { useDraftStore } from '../store/draftStore';
 
 describe('draftStore', () => {
-  let store: DraftStore;
-
   beforeEach(() => {
-    store = useDraftStore.getState();
-    useDraftStore.setState({
-      room: null,
-      wsConnected: false,
-      transcriptions: [],
-      drafts: [],
-      insights: null,
-      chatMessages: [],
-      reportStatus: null,
-      isSummaryActive: false,
-      isReportActive: false,
-    });
+    useDraftStore.setState(useDraftStore.getInitialState(), true);
   });
 
   it('should have correct initial state', () => {
-    expect(store.room).toBeNull();
-    expect(store.wsConnected).toBe(false);
+    const store = useDraftStore.getState();
+    expect(store.activeRoomId).toBeNull();
+    expect(store.insights).toEqual([]);
     expect(store.transcriptions).toEqual([]);
     expect(store.drafts).toEqual([]);
   });
 
   it('should set room correctly', () => {
     const testRoom = 'test-room-123';
-    useDraftStore.getState().setRoom(testRoom);
+    useDraftStore.getState().enterRoom(testRoom);
     
-    expect(useDraftStore.getState().room).toBe(testRoom);
+    expect(useDraftStore.getState().activeRoomId).toBe(testRoom);
   });
 
   it('should add transcriptions', () => {
@@ -60,9 +48,9 @@ describe('draftStore', () => {
     expect(useDraftStore.getState().chatMessages[0].text).toBe('Test message');
   });
 
-  it('should clear room state on exitRoom', () => {
-    useDraftStore.getState().setRoom('test-room');
-    useDraftStore.getState().setWsConnected(true);
+  it('should clear room state on leaveRoom', () => {
+    useDraftStore.getState().enterRoom('test-room');
+
     useDraftStore.getState().addTranscription({
       id: '1',
       text: 'Test',
@@ -70,16 +58,16 @@ describe('draftStore', () => {
       timestamp: new Date().toISOString(),
     });
     
-    useDraftStore.getState().exitRoom();
+    useDraftStore.getState().leaveRoom('test-room');
     
     const state = useDraftStore.getState();
-    expect(state.room).toBeNull();
-    expect(state.wsConnected).toBe(false);
+    expect(state.activeRoomId).toBeNull();
+    expect(state.chatMessages).toEqual([]);
     expect(state.transcriptions).toEqual([]);
   });
 
   it('should update report status', () => {
-    const status = { ok: true, label: 'processing', detail: 'Generating report...' };
+    const status = { status: 'processing', has_report: false };
     useDraftStore.getState().setReportStatus(status);
     
     expect(useDraftStore.getState().reportStatus).toEqual(status);
