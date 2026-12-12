@@ -1,3 +1,7 @@
+<img src=".github/project-cover.svg" width="100%" alt="FireHox Connect · A meeting workspace with separate web and API services.">
+
+[Frontend](frontend/) · [Backend](backend/) · [Installation](INSTALL.md)
+
 # 🚀 FireHox Connect
 
 [![Next.js](https://img.shields.io/badge/Next.js-14-black?style=flat-square&logo=next.js)](https://nextjs.org/)
